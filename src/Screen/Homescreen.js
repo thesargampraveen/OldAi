@@ -20,13 +20,14 @@ const Homescreen = ({navigation}) => {
 
   const handleTextInput = () => {
     console.log('Text input pressed');
-            navigation.navigate('Imageinput');
+      navigation.navigate('Imageinput');
 
   };
 
   const handleHowItWorks = () => {
     console.log('How it works pressed');
-    // Navigate to how it works screen
+       navigation.navigate('process');
+
   };
 
   const handleAboutVedAI = () => {

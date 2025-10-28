@@ -7,6 +7,7 @@ import Splash from './src/Screen/Splash'
 import Homescreen from './src/Screen/Homescreen'
 import Textinput from './src/Screen/Textinput'
 import Imageinput from './src/Screen/Imageinput'
+import Process from './src/Screen/Process'
 
 const Stack = createNativeStackNavigator();
 const App = () => {
@@ -19,6 +20,8 @@ const App = () => {
         <Stack.Screen name='Home' component={Homescreen} />
         <Stack.Screen name='Textinput' component={Textinput} />
         <Stack.Screen name= 'Imageinput' component={Imageinput} />
+                <Stack.Screen name= 'process' component={Process} />
+
 
 
 

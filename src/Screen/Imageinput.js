@@ -14,7 +14,7 @@ import {
 import Ionicons from 'react-native-vector-icons/Ionicons';
 import { launchCamera, launchImageLibrary } from 'react-native-image-picker';
 
-const Imageinput = () => {
+const Imageinput = ({navigation}) => {
   const [selectedInput, setSelectedInput] = useState('text');
   const [query, setQuery] = useState('');
   const [selectedLanguage, setSelectedLanguage] = useState('English');
@@ -45,7 +45,7 @@ const Imageinput = () => {
 
     launchCamera(options, (response) => {
       if (response.didCancel || response.error) {
-        return;
+        return;  
       }
       if (response.assets && response.assets[0]) {
         setSelectedImage(response.assets[0]);
@@ -87,7 +87,7 @@ const Imageinput = () => {
     <SafeAreaView style={styles.container}>
       {/* Header */}
       <View style={styles.header}>
-        <TouchableOpacity style={styles.backButton}>
+        <TouchableOpacity style={styles.backButton}  onPress={() => navigation.goBack('Home')}   >
           <Ionicons name="arrow-back" size={24} color="#333" />
         </TouchableOpacity>
         <View style={styles.headerContent}>
